@@ -42,7 +42,7 @@ function takeKey(){
 function goBackToFront() {
     saveGame();
     setTimeout(function () {
-        window.location.href = "http://127.0.0.1:5500/cave.html";
+        window.location.href = "cave.html";
     }, 1000);
 }
 

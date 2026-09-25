@@ -22,7 +22,7 @@ function delayedRedirect() {
     saveGame();
     // _______________copied from online__________________ // 
     setTimeout(function () {
-        window.location.href = "http://127.0.0.1:5500/hallway1.html";
+        window.location.href = "hallway1.html";
     }, 1000);
     // _________________________________________ // 
 
@@ -32,7 +32,7 @@ function goUpstairs() {
     saveGame();
     // _______________copied from online__________________ // 
     setTimeout(function () {
-        window.location.href = "http://127.0.0.1:5500/upstairs.html";
+        window.location.href = "upstairs.html";
     }, 1000);
     // _________________________________________ // 
 

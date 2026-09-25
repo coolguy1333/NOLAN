@@ -18,7 +18,7 @@ if(storedData){
 document.getElementById("gameButton").addEventListener(
     "click", () => {
         saveGame();
-        window.location = "http://127.0.0.1:5500/index.html";
+        window.location = "index.html";
 })
 
 document.getElementById("scrapClickUpgrade").addEventListener(

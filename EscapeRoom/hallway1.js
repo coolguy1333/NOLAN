@@ -25,7 +25,7 @@ function goBack() {
     // Delay for 1 seconds (1000 milliseconds)
     // _______________copied from online__________________ // 
     setTimeout(function () {
-        window.location.href = "http://127.0.0.1:5500/startingRoom.html";
+        window.location.href = "startingRoom.html";
     }, 1000);
     // _________________________________________ // 
 
@@ -46,7 +46,7 @@ async function goOn(){
         audio.play();
         // _______________copied from online__________________ // 
     setTimeout(function () {
-        window.location.href = "http://127.0.0.1:5500/theRoom.html";
+        window.location.href = "theRoom.html";
     }, 1600);
     // _________________________________________ //  
     }

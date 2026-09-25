@@ -22,7 +22,7 @@ function keyHoleWork(){
     saveGame();
     if (player.things.key) {
     setTimeout(function () {
-        window.location.href = "http://127.0.0.1:5500/final-room.html";
+        window.location.href = "final-room.html";
     }, 1000);
     }
     else{
@@ -37,7 +37,7 @@ function goBack() {
     // Delay for 1 seconds (1000 milliseconds)
     // _______________copied from online__________________ // 
     setTimeout(function () {
-        window.location.href = "http://127.0.0.1:5500/road.html";
+        window.location.href = "road.html";
     }, 1000);
     // _________________________________________ // 
 

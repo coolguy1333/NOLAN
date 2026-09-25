@@ -21,7 +21,7 @@ function saveGame() {
 function tvRoomButton(){
   saveGame();
   setTimeout(function() {
-      window.location.href = "http://127.0.0.1:5500/tv-room.html";
+      window.location.href = "tv-room.html";
     }, 1000);
 }
 

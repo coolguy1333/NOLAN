@@ -21,7 +21,7 @@ function saveGame(){
 function goBack() {
     saveGame();
     setTimeout(function () {
-        window.location.href = "http://127.0.0.1:5500/road.html";
+        window.location.href = "road.html";
     }, 1000);
 
 }
@@ -29,7 +29,7 @@ function goBack() {
 function goOn(){
     saveGame();
     setTimeout(function () {
-        window.location.href = "http://127.0.0.1:5500/inCave.html";
+        window.location.href = "inCave.html";
     }, 1600);
 }
 

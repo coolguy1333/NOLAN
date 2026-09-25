@@ -35,7 +35,7 @@ window.addEventListener("load", (event) => {
     setTimeout(function () {
         player.things.news = true;
         saveGame()
-        window.location.href = "http://127.0.0.1:5500/tv-room.html";
+        window.location.href = "tv-room.html";
     }, 21000);
 })
     // _________________________________________ //

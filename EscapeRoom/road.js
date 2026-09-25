@@ -51,7 +51,7 @@ document.addEventListener("keydown", function(event) {
             saveGame()
             player.things.rightSideRoad = "true";
             saveGame()
-            window.location.href = "http://127.0.0.1:5500/cave.html";
+            window.location.href = "cave.html";
         }
     }
     if (event.key === "ArrowLeft") {
@@ -63,7 +63,7 @@ document.addEventListener("keydown", function(event) {
             saveGame()
             player.things.rightSideRoad = "false";
             saveGame()
-            window.location.href = "http://127.0.0.1:5500/tv-room.html";
+            window.location.href = "tv-room.html";
         }
     }
     if (event.key === "ArrowRight" && event.shiftKey) {
@@ -75,7 +75,7 @@ document.addEventListener("keydown", function(event) {
             saveGame()
             player.things.rightSideRoad = "true";
             saveGame()
-            window.location.href = "http://127.0.0.1:5500/cave.html";
+            window.location.href = "cave.html";
         }
     }
     if (event.key === "ArrowLeft" && event.shiftKey) {
@@ -87,7 +87,7 @@ document.addEventListener("keydown", function(event) {
             saveGame()
             player.things.rightSideRoad = "false";
             saveGame()
-            window.location.href = "http://127.0.0.1:5500/tv-room.html";
+            window.location.href = "tv-room.html";
         }
     }
     // ----------------------------------------------------------UP --------------------------------------------------------------//
@@ -99,7 +99,7 @@ document.addEventListener("keydown", function(event) {
         document.getElementById("fredCar").style.marginTop = carDistanceUp + "px";
         console.log(carDistanceUp)
         if(carDistanceUp <= -150){
-            window.location.href = "http://127.0.0.1:5500/space.html";
+            window.location.href = "space.html";
         }
     }
 
